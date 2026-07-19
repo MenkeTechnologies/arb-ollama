@@ -1,0 +1,5 @@
+[package]
+name = "ollama"
+version = "0.1.0"
+license = "MIT"
+description = "Live view of the models loaded in the local Ollama LLM server (ollama ps)"

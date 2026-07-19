@@ -1,0 +1,5 @@
+# ollama — models currently loaded in the local Ollama server, from `ollama ps`.
+! ollama ps every 3s
+tail .models
+source .models { in }
+grid .models -row 0 -col 0
